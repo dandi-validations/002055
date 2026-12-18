@@ -1,0 +1,514 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-18T13:13:50+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-18T13:13:50+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 002055 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002055 --output ./derivatives bash './code/run.sh' '.' '002055' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002055/draft/dandiset.yaml?versionId=vctsC6ZEMzLE0ePif.Qyou436uIBnv.y'"...
+2026-12-18T13:13:50+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002055 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-1095600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-1023600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-1239600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2226480.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-1167600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2346960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2534160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2678160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2418960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2606160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2750160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2822160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2966160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-2894160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-3038160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-3110160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-OnCPB-951600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3206160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3387120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3278160.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3531120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3603120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PreCPB-693120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3779520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3675120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3923520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PostCPB-3995520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-1/sub-1_ses-PreCPB-765120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1133040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1421040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1565040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1493040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1637040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1709040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1867440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-2011440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-1939440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-2227440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-2371440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-11/sub-11_ses-OnCPB-1230720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-PreCPB-1044000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-OnCPB-2515440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-11/sub-11_ses-OnCPB-1367520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-10/sub-10_ses-PreCPB-972000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-11/sub-11_ses-PostCPB-1583520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-11/sub-11_ses-PostCPB-1655520.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-11/sub-11_ses-PreCPB-1029120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-OnCPB-1297200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-OnCPB-1438320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-OnCPB-1518960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-PostCPB-1749360.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-OnCPB-1590960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-PreCPB-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-PreCPB-1029360.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-PreCPB-885600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-57600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-12/sub-12_ses-PreCPB-914400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-338400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-129600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-201600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-590400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1026000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1206000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1116000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-13/sub-13_ses-NoCPB-676800.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1296000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1494000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1944000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1584000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1854000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-1674000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-2079000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-2169000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-2259000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-936000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-14/sub-14_ses-NoCPB-783000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2185920.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2113920.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2312880.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2384880.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2612400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-15/sub-15_ses-OnCPB-2735040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1064880.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1417680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1273680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1345680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1489680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1561680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1705680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1633680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1777680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1849680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1921680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM2137680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM1993680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM2065680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM2209680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM2388000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM3029280.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM3216000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM3144000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM798000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM3288000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM920880.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-PostCPB-ICM3432000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-PostCPB-ICM3360000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-PostCPB-ICM3504000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-OnCPB-ICM992880.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-16/sub-16_ses-PreCPB-ICM613200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-3721440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-1075200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-3822240.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-1147200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-4104000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-2/sub-2_ses-OnCPB-4218720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-2898960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-2970960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-3186960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-3042960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-3258960.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-OnCPB-3340800.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3484800.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3412800.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3655440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3727440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3799440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3871440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-3943440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-4177920.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-1124640.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PostCPB-4105920.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-347760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-419760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-491760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-563760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-635760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-707760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-779760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-851760.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-3/sub-3_ses-PreCPB-940080.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1086720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1302720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1374720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1446720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1518720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1662720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1806720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-2022720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-1878720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-OnCPB-2166720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PostCPB-2598720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PostCPB-2916240.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PostCPB-3060240.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PostCPB-2988240.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PostCPB-3204240.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-4/sub-4_ses-PreCPB-659040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-5/sub-5_ses-PreCPB-215040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-5/sub-5_ses-PreCPB-359040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-5/sub-5_ses-PreCPB-287040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1123200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1195200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1303680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1375680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1447680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1519680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1591680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1663680.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1964400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-1796400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-2186400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-PostCPB-2526000.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-OnCPB-2036400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-OnCPB-1141200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-6/sub-6_ses-PreCPB-903360.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-OnCPB-1213200.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-OnCPB-1443600.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-PostCPB-1724400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-PostCPB-1868400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-7/sub-7_ses-PostCPB-1652400.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-119040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-263040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-448080.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-191040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-47040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-335040.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-8/sub-8_ses-OnCPB-520080.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1060320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1132320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-117840.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1204320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1276320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1420320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1348320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1492320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1564320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-1780320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-772320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-700320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-OnCPB-844320.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-PreCPB-189840.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-PreCPB-408480.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002055/sub-9/sub-9_ses-PreCPB-336480.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 202)
+Registered 202 of 202 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002055 (--missing-file-content=stream, -J 8) ===
+2026-12-18 13:13:59,719 [    INFO] Validating 202 files
+2026-12-18 13:14:12,192 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,212 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,217 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,242 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,328 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,336 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,576 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,862 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:13,051 [    INFO] [1/202] sub-12/sub-12_ses-OnCPB-1438320.nwb: 2 issues
+2026-12-18 13:14:13,051 [    INFO] [2/202] sub-12/sub-12_ses-PreCPB-914400.nwb: 2 issues
+2026-12-18 13:14:13,052 [    INFO] [3/202] sub-12/sub-12_ses-PostCPB-1749360.nwb: 2 issues
+2026-12-18 13:14:13,052 [    INFO] [4/202] sub-12/sub-12_ses-OnCPB-1297200.nwb: 2 issues
+2026-12-18 13:14:13,154 [    INFO] [5/202] sub-12/sub-12_ses-OnCPB-1590960.nwb: 2 issues
+2026-12-18 13:14:13,165 [    INFO] [6/202] sub-12/sub-12_ses-OnCPB-1518960.nwb: 2 issues
+2026-12-18 13:14:13,259 [    INFO] [7/202] sub-12/sub-12_ses-PreCPB-1029360.nwb: 2 issues
+2026-12-18 13:14:13,604 [    INFO] [8/202] sub-12/sub-12_ses-PreCPB-885600.nwb: 2 issues
+2026-12-18 13:14:15,440 [    INFO] [9/202] sub-12/sub-12_ses-PreCPB-1.nwb: 2 issues
+2026-12-18 13:14:15,982 [    INFO] [10/202] sub-4/sub-4_ses-OnCPB-1446720.nwb: 3 issues
+2026-12-18 13:14:16,010 [    INFO] [11/202] sub-4/sub-4_ses-OnCPB-1374720.nwb: 3 issues
+2026-12-18 13:14:16,052 [    INFO] [12/202] sub-4/sub-4_ses-OnCPB-1086720.nwb: 3 issues
+2026-12-18 13:14:16,159 [    INFO] [13/202] sub-4/sub-4_ses-PostCPB-3060240.nwb: 3 issues
+2026-12-18 13:14:16,563 [    INFO] [14/202] sub-4/sub-4_ses-PostCPB-2916240.nwb: 3 issues
+2026-12-18 13:14:16,611 [    INFO] [15/202] sub-4/sub-4_ses-OnCPB-1878720.nwb: 3 issues
+2026-12-18 13:14:16,725 [    INFO] [16/202] sub-4/sub-4_ses-PostCPB-3204240.nwb: 3 issues
+2026-12-18 13:14:18,266 [    INFO] [17/202] sub-4/sub-4_ses-OnCPB-2022720.nwb: 3 issues
+2026-12-18 13:14:18,549 [    INFO] [18/202] sub-4/sub-4_ses-PostCPB-2988240.nwb: 3 issues
+2026-12-18 13:14:18,709 [    INFO] [19/202] sub-4/sub-4_ses-OnCPB-1518720.nwb: 3 issues
+2026-12-18 13:14:18,874 [    INFO] [20/202] sub-4/sub-4_ses-OnCPB-2166720.nwb: 3 issues
+2026-12-18 13:14:18,938 [    INFO] [21/202] sub-4/sub-4_ses-PreCPB-659040.nwb: 3 issues
+2026-12-18 13:14:19,245 [    INFO] [22/202] sub-4/sub-4_ses-OnCPB-1662720.nwb: 3 issues
+2026-12-18 13:14:19,339 [    INFO] [23/202] sub-4/sub-4_ses-OnCPB-1302720.nwb: 3 issues
+2026-12-18 13:14:19,716 [    INFO] [24/202] sub-4/sub-4_ses-PostCPB-2598720.nwb: 3 issues
+2026-12-18 13:14:21,015 [    INFO] [25/202] sub-4/sub-4_ses-OnCPB-1806720.nwb: 3 issues
+2026-12-18 13:14:21,289 [    INFO] [26/202] sub-6/sub-6_ses-OnCPB-1447680.nwb: 3 issues
+2026-12-18 13:14:21,474 [    INFO] [27/202] sub-6/sub-6_ses-OnCPB-2186400.nwb: 3 issues
+2026-12-18 13:14:21,665 [    INFO] [28/202] sub-6/sub-6_ses-OnCPB-1964400.nwb: 3 issues
+2026-12-18 13:14:21,853 [    INFO] [29/202] sub-6/sub-6_ses-OnCPB-1195200.nwb: 3 issues
+2026-12-18 13:14:22,016 [    INFO] [30/202] sub-6/sub-6_ses-OnCPB-1591680.nwb: 3 issues
+2026-12-18 13:14:22,154 [    INFO] [31/202] sub-6/sub-6_ses-OnCPB-1663680.nwb: 3 issues
+2026-12-18 13:14:22,456 [    INFO] [32/202] sub-6/sub-6_ses-PostCPB-2526000.nwb: 3 issues
+2026-12-18 13:14:23,909 [    INFO] [33/202] sub-6/sub-6_ses-OnCPB-1519680.nwb: 3 issues
+2026-12-18 13:14:24,039 [    INFO] [34/202] sub-6/sub-6_ses-PreCPB-903360.nwb: 3 issues
+2026-12-18 13:14:24,222 [    INFO] [35/202] sub-6/sub-6_ses-OnCPB-2036400.nwb: 3 issues
+2026-12-18 13:14:24,440 [    INFO] [36/202] sub-6/sub-6_ses-OnCPB-1375680.nwb: 3 issues
+2026-12-18 13:14:24,471 [    INFO] [37/202] sub-6/sub-6_ses-OnCPB-1123200.nwb: 3 issues
+2026-12-18 13:14:24,705 [    INFO] [38/202] sub-6/sub-6_ses-OnCPB-1303680.nwb: 3 issues
+2026-12-18 13:14:25,061 [    INFO] [39/202] sub-16/sub-16_ses-OnCPB-ICM2209680.nwb: 2 issues
+2026-12-18 13:14:25,104 [    INFO] [40/202] sub-6/sub-6_ses-OnCPB-1796400.nwb: 3 issues
+2026-12-18 13:14:26,593 [    INFO] [41/202] sub-16/sub-16_ses-OnCPB-ICM1561680.nwb: 2 issues
+2026-12-18 13:14:26,742 [    INFO] [42/202] sub-16/sub-16_ses-OnCPB-ICM1345680.nwb: 2 issues
+2026-12-18 13:14:26,752 [    INFO] [43/202] sub-16/sub-16_ses-PostCPB-ICM3360000.nwb: 2 issues
+2026-12-18 13:14:27,062 [    INFO] [44/202] sub-16/sub-16_ses-OnCPB-ICM1489680.nwb: 2 issues
+2026-12-18 13:14:27,091 [    INFO] [45/202] sub-16/sub-16_ses-OnCPB-ICM2137680.nwb: 2 issues
+2026-12-18 13:14:27,229 [    INFO] [46/202] sub-16/sub-16_ses-OnCPB-ICM1849680.nwb: 2 issues
+2026-12-18 13:14:27,816 [    INFO] [47/202] sub-16/sub-16_ses-OnCPB-ICM1777680.nwb: 2 issues
+2026-12-18 13:14:28,017 [    INFO] [48/202] sub-16/sub-16_ses-OnCPB-ICM3288000.nwb: 2 issues
+2026-12-18 13:14:29,305 [    INFO] [49/202] sub-16/sub-16_ses-OnCPB-ICM1705680.nwb: 2 issues
+2026-12-18 13:14:29,322 [    INFO] [50/202] sub-16/sub-16_ses-OnCPB-ICM1273680.nwb: 2 issues
+2026-12-18 13:14:29,749 [    INFO] [51/202] sub-16/sub-16_ses-OnCPB-ICM1633680.nwb: 2 issues
+2026-12-18 13:14:29,883 [    INFO] [52/202] sub-16/sub-16_ses-OnCPB-ICM798000.nwb: 2 issues
+2026-12-18 13:14:29,982 [    INFO] [53/202] sub-16/sub-16_ses-OnCPB-ICM920880.nwb: 2 issues
+2026-12-18 13:14:30,198 [    INFO] [54/202] sub-16/sub-16_ses-PostCPB-ICM3504000.nwb: 2 issues
+2026-12-18 13:14:30,326 [    INFO] [55/202] sub-16/sub-16_ses-OnCPB-ICM3144000.nwb: 2 issues
+2026-12-18 13:14:30,714 [    INFO] [56/202] sub-16/sub-16_ses-PreCPB-ICM613200.nwb: 2 issues
+2026-12-18 13:14:31,991 [    INFO] [57/202] sub-16/sub-16_ses-OnCPB-ICM1993680.nwb: 2 issues
+2026-12-18 13:14:32,260 [    INFO] [58/202] sub-16/sub-16_ses-OnCPB-ICM3216000.nwb: 2 issues
+2026-12-18 13:14:32,385 [    INFO] [59/202] sub-16/sub-16_ses-OnCPB-ICM2065680.nwb: 2 issues
+2026-12-18 13:14:32,476 [    INFO] [60/202] sub-16/sub-16_ses-OnCPB-ICM3029280.nwb: 2 issues
+2026-12-18 13:14:32,722 [    INFO] [61/202] sub-16/sub-16_ses-OnCPB-ICM1417680.nwb: 2 issues
+2026-12-18 13:14:32,907 [    INFO] [62/202] sub-16/sub-16_ses-OnCPB-ICM2388000.nwb: 2 issues
+2026-12-18 13:14:33,019 [    INFO] [63/202] sub-16/sub-16_ses-OnCPB-ICM1921680.nwb: 2 issues
+2026-12-18 13:14:33,379 [    INFO] [64/202] sub-16/sub-16_ses-PostCPB-ICM3432000.nwb: 2 issues
+2026-12-18 13:14:34,572 [    INFO] [65/202] sub-16/sub-16_ses-OnCPB-ICM1064880.nwb: 2 issues
+2026-12-18 13:14:34,859 [    INFO] [66/202] sub-16/sub-16_ses-OnCPB-ICM992880.nwb: 2 issues
+2026-12-18 13:14:35,094 [    INFO] [67/202] sub-14/sub-14_ses-NoCPB-1296000.nwb: 2 issues
+2026-12-18 13:14:35,243 [    INFO] [68/202] sub-14/sub-14_ses-NoCPB-2169000.nwb: 2 issues
+2026-12-18 13:14:35,331 [    INFO] [69/202] sub-14/sub-14_ses-NoCPB-1116000.nwb: 2 issues
+2026-12-18 13:14:35,633 [    INFO] [70/202] sub-14/sub-14_ses-NoCPB-783000.nwb: 2 issues
+2026-12-18 13:14:35,714 [    INFO] [71/202] sub-14/sub-14_ses-NoCPB-1674000.nwb: 2 issues
+2026-12-18 13:14:36,074 [    INFO] [72/202] sub-14/sub-14_ses-NoCPB-1026000.nwb: 2 issues
+2026-12-18 13:14:37,196 [    INFO] [73/202] sub-14/sub-14_ses-NoCPB-2259000.nwb: 2 issues
+2026-12-18 13:14:37,537 [    INFO] [74/202] sub-14/sub-14_ses-NoCPB-1494000.nwb: 2 issues
+2026-12-18 13:14:37,582 [    INFO] [75/202] sub-14/sub-14_ses-NoCPB-2079000.nwb: 2 issues
+2026-12-18 13:14:37,980 [    INFO] [76/202] sub-14/sub-14_ses-NoCPB-1206000.nwb: 2 issues
+2026-12-18 13:14:38,186 [    INFO] [77/202] sub-14/sub-14_ses-NoCPB-1944000.nwb: 2 issues
+2026-12-18 13:14:38,355 [    INFO] [78/202] sub-14/sub-14_ses-NoCPB-936000.nwb: 2 issues
+2026-12-18 13:14:38,413 [    INFO] [79/202] sub-14/sub-14_ses-NoCPB-1854000.nwb: 2 issues
+2026-12-18 13:14:38,940 [    INFO] [80/202] sub-14/sub-14_ses-NoCPB-1584000.nwb: 2 issues
+2026-12-18 13:14:39,861 [    INFO] [81/202] sub-15/sub-15_ses-OnCPB-2735040.nwb: 2 issues
+2026-12-18 13:14:40,182 [    INFO] [82/202] sub-15/sub-15_ses-OnCPB-2384880.nwb: 2 issues
+2026-12-18 13:14:40,444 [    INFO] [83/202] sub-15/sub-15_ses-OnCPB-2612400.nwb: 2 issues
+2026-12-18 13:14:40,643 [    INFO] [84/202] sub-15/sub-15_ses-OnCPB-2113920.nwb: 2 issues
+2026-12-18 13:14:40,786 [    INFO] [85/202] sub-15/sub-15_ses-OnCPB-2185920.nwb: 2 issues
+2026-12-18 13:14:41,171 [    INFO] [86/202] sub-15/sub-15_ses-OnCPB-2312880.nwb: 2 issues
+2026-12-18 13:14:41,319 [    INFO] [87/202] sub-10/sub-10_ses-OnCPB-1939440.nwb: 2 issues
+2026-12-18 13:14:41,584 [    INFO] [88/202] sub-10/sub-10_ses-OnCPB-1867440.nwb: 2 issues
+2026-12-18 13:14:42,820 [    INFO] [89/202] sub-10/sub-10_ses-OnCPB-1709040.nwb: 2 issues
+2026-12-18 13:14:43,179 [    INFO] [90/202] sub-10/sub-10_ses-OnCPB-1565040.nwb: 2 issues
+2026-12-18 13:14:43,449 [    INFO] [91/202] sub-10/sub-10_ses-OnCPB-1421040.nwb: 2 issues
+2026-12-18 13:14:43,672 [    INFO] [92/202] sub-10/sub-10_ses-OnCPB-1493040.nwb: 2 issues
+2026-12-18 13:14:44,001 [    INFO] [93/202] sub-10/sub-10_ses-PreCPB-1044000.nwb: 2 issues
+2026-12-18 13:14:44,021 [    INFO] [94/202] sub-10/sub-10_ses-OnCPB-2371440.nwb: 2 issues
+2026-12-18 13:14:44,493 [    INFO] [95/202] sub-10/sub-10_ses-OnCPB-2011440.nwb: 2 issues
+2026-12-18 13:14:44,598 [    INFO] [96/202] sub-10/sub-10_ses-OnCPB-1637040.nwb: 2 issues
+2026-12-18 13:14:45,686 [    INFO] [97/202] sub-10/sub-10_ses-OnCPB-2515440.nwb: 2 issues
+2026-12-18 13:14:45,928 [    INFO] [98/202] sub-10/sub-10_ses-PreCPB-972000.nwb: 2 issues
+2026-12-18 13:14:46,035 [    INFO] [99/202] sub-10/sub-10_ses-OnCPB-2227440.nwb: 2 issues
+2026-12-18 13:14:46,359 [    INFO] [100/202] sub-10/sub-10_ses-OnCPB-1133040.nwb: 2 issues
+2026-12-18 13:14:46,407 [    INFO] [101/202] sub-11/sub-11_ses-PostCPB-1583520.nwb: 2 issues
+2026-12-18 13:14:46,699 [    INFO] [102/202] sub-11/sub-11_ses-PostCPB-1655520.nwb: 2 issues
+2026-12-18 13:14:47,410 [    INFO] [103/202] sub-11/sub-11_ses-OnCPB-1367520.nwb: 2 issues
+2026-12-18 13:14:47,463 [    INFO] [104/202] sub-11/sub-11_ses-OnCPB-1230720.nwb: 2 issues
+2026-12-18 13:14:48,236 [    INFO] [105/202] sub-11/sub-11_ses-PreCPB-1029120.nwb: 2 issues
+2026-12-18 13:14:48,738 [    INFO] [106/202] sub-3/sub-3_ses-PreCPB-491760.nwb: 3 issues
+2026-12-18 13:14:48,896 [    INFO] [107/202] sub-3/sub-3_ses-PreCPB-779760.nwb: 3 issues
+2026-12-18 13:14:49,234 [    INFO] [108/202] sub-3/sub-3_ses-PostCPB-3655440.nwb: 3 issues
+2026-12-18 13:14:49,276 [    INFO] [109/202] sub-3/sub-3_ses-PostCPB-3799440.nwb: 3 issues
+2026-12-18 13:14:49,549 [    INFO] [110/202] sub-3/sub-3_ses-PostCPB-4105920.nwb: 3 issues
+2026-12-18 13:14:50,398 [    INFO] [111/202] sub-3/sub-3_ses-PostCPB-3727440.nwb: 3 issues
+2026-12-18 13:14:50,571 [    INFO] [112/202] sub-3/sub-3_ses-PreCPB-707760.nwb: 3 issues
+2026-12-18 13:14:50,965 [    INFO] [113/202] sub-3/sub-3_ses-PostCPB-3412800.nwb: 3 issues
+2026-12-18 13:14:51,711 [    INFO] [114/202] sub-3/sub-3_ses-OnCPB-3258960.nwb: 3 issues
+2026-12-18 13:14:51,760 [    INFO] [115/202] sub-3/sub-3_ses-PreCPB-851760.nwb: 3 issues
+2026-12-18 13:14:52,023 [    INFO] [116/202] sub-3/sub-3_ses-OnCPB-3042960.nwb: 3 issues
+2026-12-18 13:14:52,236 [    INFO] [117/202] sub-3/sub-3_ses-PreCPB-635760.nwb: 3 issues
+2026-12-18 13:14:52,498 [    INFO] [118/202] sub-3/sub-3_ses-PreCPB-1124640.nwb: 3 issues
+2026-12-18 13:14:53,490 [    INFO] [119/202] sub-3/sub-3_ses-OnCPB-3186960.nwb: 3 issues
+2026-12-18 13:14:53,770 [    INFO] [120/202] sub-3/sub-3_ses-OnCPB-2898960.nwb: 3 issues
+2026-12-18 13:14:53,941 [    INFO] [121/202] sub-3/sub-3_ses-OnCPB-2970960.nwb: 3 issues
+2026-12-18 13:14:54,507 [    INFO] [122/202] sub-3/sub-3_ses-PostCPB-3871440.nwb: 3 issues
+2026-12-18 13:14:54,823 [    INFO] [123/202] sub-3/sub-3_ses-OnCPB-3340800.nwb: 3 issues
+2026-12-18 13:14:55,118 [    INFO] [124/202] sub-3/sub-3_ses-PreCPB-940080.nwb: 3 issues
+2026-12-18 13:14:55,118 [    INFO] [125/202] sub-3/sub-3_ses-PreCPB-419760.nwb: 3 issues
+2026-12-18 13:14:55,508 [    INFO] [126/202] sub-3/sub-3_ses-PostCPB-3943440.nwb: 3 issues
+2026-12-18 13:14:56,497 [    INFO] [127/202] sub-3/sub-3_ses-PostCPB-4177920.nwb: 3 issues
+2026-12-18 13:14:56,869 [    INFO] [128/202] sub-3/sub-3_ses-PreCPB-347760.nwb: 3 issues
+2026-12-18 13:14:56,977 [    INFO] [129/202] sub-3/sub-3_ses-PostCPB-3484800.nwb: 3 issues
+2026-12-18 13:14:57,146 [    INFO] [130/202] sub-3/sub-3_ses-PreCPB-563760.nwb: 3 issues
+2026-12-18 13:14:57,604 [    INFO] [131/202] sub-5/sub-5_ses-PreCPB-215040.nwb: 3 issues
+2026-12-18 13:14:57,953 [    INFO] [132/202] sub-5/sub-5_ses-PreCPB-287040.nwb: 3 issues
+2026-12-18 13:14:58,047 [    INFO] [133/202] sub-5/sub-5_ses-PreCPB-359040.nwb: 3 issues
+2026-12-18 13:14:58,196 [    INFO] [134/202] sub-8/sub-8_ses-OnCPB-47040.nwb: 2 issues
+2026-12-18 13:14:59,385 [    INFO] [135/202] sub-8/sub-8_ses-OnCPB-335040.nwb: 2 issues
+2026-12-18 13:14:59,490 [    INFO] [136/202] sub-8/sub-8_ses-OnCPB-119040.nwb: 2 issues
+2026-12-18 13:14:59,791 [    INFO] [137/202] sub-8/sub-8_ses-OnCPB-448080.nwb: 2 issues
+2026-12-18 13:14:59,916 [    INFO] [138/202] sub-8/sub-8_ses-OnCPB-263040.nwb: 2 issues
+2026-12-18 13:15:00,400 [    INFO] [139/202] sub-8/sub-8_ses-OnCPB-191040.nwb: 2 issues
+2026-12-18 13:15:00,701 [    INFO] [140/202] sub-8/sub-8_ses-OnCPB-520080.nwb: 2 issues
+2026-12-18 13:15:00,931 [    INFO] [141/202] sub-9/sub-9_ses-OnCPB-1492320.nwb: 2 issues
+2026-12-18 13:15:01,060 [    INFO] [142/202] sub-9/sub-9_ses-OnCPB-772320.nwb: 2 issues
+2026-12-18 13:15:02,064 [    INFO] [143/202] sub-9/sub-9_ses-PreCPB-408480.nwb: 2 issues
+2026-12-18 13:15:02,224 [    INFO] [144/202] sub-9/sub-9_ses-OnCPB-1780320.nwb: 2 issues
+2026-12-18 13:15:02,512 [    INFO] [145/202] sub-9/sub-9_ses-OnCPB-1348320.nwb: 2 issues
+2026-12-18 13:15:02,710 [    INFO] [146/202] sub-9/sub-9_ses-OnCPB-1276320.nwb: 2 issues
+2026-12-18 13:15:02,993 [    INFO] [147/202] sub-9/sub-9_ses-OnCPB-844320.nwb: 2 issues
+2026-12-18 13:15:03,271 [    INFO] [148/202] sub-9/sub-9_ses-OnCPB-1420320.nwb: 2 issues
+2026-12-18 13:15:03,649 [    INFO] [149/202] sub-9/sub-9_ses-OnCPB-1132320.nwb: 2 issues
+2026-12-18 13:15:03,883 [    INFO] [150/202] sub-9/sub-9_ses-OnCPB-1204320.nwb: 2 issues
+2026-12-18 13:15:04,956 [    INFO] [151/202] sub-9/sub-9_ses-OnCPB-1564320.nwb: 2 issues
+2026-12-18 13:15:05,129 [    INFO] [152/202] sub-9/sub-9_ses-PreCPB-189840.nwb: 2 issues
+2026-12-18 13:15:05,320 [    INFO] [153/202] sub-9/sub-9_ses-OnCPB-117840.nwb: 2 issues
+2026-12-18 13:15:05,471 [    INFO] [154/202] sub-9/sub-9_ses-OnCPB-1060320.nwb: 2 issues
+2026-12-18 13:15:05,664 [    INFO] [155/202] sub-9/sub-9_ses-PreCPB-336480.nwb: 2 issues
+2026-12-18 13:15:05,938 [    INFO] [156/202] sub-9/sub-9_ses-OnCPB-700320.nwb: 2 issues
+2026-12-18 13:15:06,665 [    INFO] [157/202] sub-1/sub-1_ses-PostCPB-3995520.nwb: 3 issues
+2026-12-18 13:15:06,927 [    INFO] [158/202] sub-1/sub-1_ses-PostCPB-3387120.nwb: 3 issues
+2026-12-18 13:15:07,968 [    INFO] [159/202] sub-1/sub-1_ses-OnCPB-1167600.nwb: 3 issues
+2026-12-18 13:15:08,024 [    INFO] [160/202] sub-1/sub-1_ses-OnCPB-951600.nwb: 3 issues
+2026-12-18 13:15:08,232 [    INFO] [161/202] sub-1/sub-1_ses-OnCPB-2534160.nwb: 3 issues
+2026-12-18 13:15:08,458 [    INFO] [162/202] sub-1/sub-1_ses-PostCPB-3923520.nwb: 3 issues
+2026-12-18 13:15:08,581 [    INFO] [163/202] sub-1/sub-1_ses-OnCPB-2966160.nwb: 3 issues
+2026-12-18 13:15:08,909 [    INFO] [164/202] sub-1/sub-1_ses-PreCPB-693120.nwb: 3 issues
+2026-12-18 13:15:09,628 [    INFO] [165/202] sub-1/sub-1_ses-OnCPB-3110160.nwb: 3 issues
+2026-12-18 13:15:10,040 [    INFO] [166/202] sub-1/sub-1_ses-PostCPB-3675120.nwb: 3 issues
+2026-12-18 13:15:10,609 [    INFO] [167/202] sub-1/sub-1_ses-OnCPB-2894160.nwb: 3 issues
+2026-12-18 13:15:10,969 [    INFO] [168/202] sub-1/sub-1_ses-PostCPB-3206160.nwb: 3 issues
+2026-12-18 13:15:11,121 [    INFO] [169/202] sub-1/sub-1_ses-OnCPB-2418960.nwb: 3 issues
+2026-12-18 13:15:11,307 [    INFO] [170/202] sub-1/sub-1_ses-OnCPB-2346960.nwb: 3 issues
+2026-12-18 13:15:11,650 [    INFO] [171/202] sub-1/sub-1_ses-OnCPB-1023600.nwb: 3 issues
+2026-12-18 13:15:11,669 [    INFO] [172/202] sub-1/sub-1_ses-OnCPB-2606160.nwb: 3 issues
+2026-12-18 13:15:12,413 [    INFO] [173/202] sub-1/sub-1_ses-OnCPB-3038160.nwb: 3 issues
+2026-12-18 13:15:12,850 [    INFO] [174/202] sub-1/sub-1_ses-PreCPB-765120.nwb: 3 issues
+2026-12-18 13:15:13,263 [    INFO] [175/202] sub-1/sub-1_ses-OnCPB-2822160.nwb: 3 issues
+2026-12-18 13:15:13,749 [    INFO] [176/202] sub-1/sub-1_ses-PostCPB-3278160.nwb: 3 issues
+2026-12-18 13:15:13,936 [    INFO] [177/202] sub-1/sub-1_ses-PostCPB-3603120.nwb: 3 issues
+2026-12-18 13:15:14,082 [    INFO] [178/202] sub-1/sub-1_ses-OnCPB-2678160.nwb: 3 issues
+2026-12-18 13:15:14,462 [    INFO] [179/202] sub-1/sub-1_ses-PostCPB-3531120.nwb: 3 issues
+2026-12-18 13:15:14,596 [    INFO] [180/202] sub-1/sub-1_ses-PostCPB-3779520.nwb: 3 issues
+2026-12-18 13:15:15,359 [    INFO] [181/202] sub-1/sub-1_ses-OnCPB-2226480.nwb: 3 issues
+2026-12-18 13:15:15,604 [    INFO] [182/202] sub-1/sub-1_ses-OnCPB-1239600.nwb: 3 issues
+2026-12-18 13:15:15,967 [    INFO] [183/202] sub-1/sub-1_ses-OnCPB-1095600.nwb: 3 issues
+2026-12-18 13:15:16,373 [    INFO] [184/202] sub-1/sub-1_ses-OnCPB-2750160.nwb: 3 issues
+2026-12-18 13:15:16,777 [    INFO] [185/202] sub-7/sub-7_ses-PostCPB-1868400.nwb: 2 issues
+2026-12-18 13:15:16,807 [    INFO] [186/202] sub-7/sub-7_ses-PostCPB-1724400.nwb: 2 issues
+2026-12-18 13:15:17,218 [    INFO] [187/202] sub-7/sub-7_ses-OnCPB-1213200.nwb: 2 issues
+2026-12-18 13:15:17,467 [    INFO] [188/202] sub-7/sub-7_ses-PostCPB-1652400.nwb: 2 issues
+2026-12-18 13:15:18,200 [    INFO] [189/202] sub-7/sub-7_ses-OnCPB-1141200.nwb: 2 issues
+2026-12-18 13:15:18,495 [    INFO] [190/202] sub-7/sub-7_ses-OnCPB-1443600.nwb: 2 issues
+2026-12-18 13:15:18,727 [    INFO] [191/202] sub-13/sub-13_ses-NoCPB-590400.nwb: 2 issues
+2026-12-18 13:15:18,934 [    INFO] [192/202] sub-13/sub-13_ses-NoCPB-201600.nwb: 2 issues
+2026-12-18 13:15:19,630 [    INFO] [193/202] sub-13/sub-13_ses-NoCPB-676800.nwb: 2 issues
+2026-12-18 13:15:19,680 [    INFO] [194/202] sub-13/sub-13_ses-NoCPB-338400.nwb: 2 issues
+2026-12-18 13:15:19,893 [    INFO] [195/202] sub-13/sub-13_ses-NoCPB-57600.nwb: 2 issues
+2026-12-18 13:15:20,272 [    INFO] [196/202] sub-13/sub-13_ses-NoCPB-129600.nwb: 2 issues
+2026-12-18 13:15:21,041 [    INFO] [197/202] sub-2/sub-2_ses-OnCPB-1147200.nwb: 3 issues
+2026-12-18 13:15:21,114 [    INFO] [198/202] sub-2/sub-2_ses-OnCPB-4218720.nwb: 3 issues
+2026-12-18 13:15:21,166 [    INFO] [199/202] sub-2/sub-2_ses-OnCPB-4104000.nwb: 3 issues
+2026-12-18 13:15:21,470 [    INFO] [200/202] sub-2/sub-2_ses-OnCPB-1075200.nwb: 3 issues
+2026-12-18 13:15:21,930 [    INFO] [201/202] sub-2/sub-2_ses-OnCPB-3721440.nwb: 3 issues
+2026-12-18 13:15:22,039 [    INFO] [202/202] sub-2/sub-2_ses-OnCPB-3822240.nwb: 3 issues
+2026-12-18 13:15:23,530 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 698
+By severity:
+  WARNING: 496
+  INFO: 202
+By validator:
+  nwbinspector: 496
+  dandi: 202
+By standard:
+  N/A: 496
+  DANDI-LAYOUT: 202
+2026-12-18 13:15:23,532 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.13.57Z-4077.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-18 13:15:24,316 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.15.24Z-48633.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002055/002055/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002055/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-18T13:15:27+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 002055 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002055 --output ./derivatives bash './code/run.sh' '.' '002055' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002055/draft/dandiset.yaml?versionId=vctsC6ZEMzLE0ePif.Qyou436uIBnv.y'
+Log files location: ./logs/duct_
+Wall Clock Time: 96.330 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 1.7 GB
+Virtual Memory Peak Usage (VSZ): 4.4 TB
+Virtual Memory Average Usage (VSZ): 675.5 GB
+Memory Peak Percentage: 12.60%
+Memory Average Percentage: 9.70%
+CPU Peak Usage: 490.20%
+Average CPU Usage: 235.25%
+
