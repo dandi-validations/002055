@@ -1,0 +1,234 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:17:30,161 [    INFO] Validating 202 files
+2026-12-25 14:17:40,298 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:40,323 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:40,326 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:40,358 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:40,583 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:40,739 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:41,028 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:41,118 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:17:41,453 [    INFO] [1/202] sub-12/sub-12_ses-OnCPB-1438320.nwb: 2 issues
+2026-12-25 14:17:41,454 [    INFO] [2/202] sub-12/sub-12_ses-OnCPB-1518960.nwb: 2 issues
+2026-12-25 14:17:41,454 [    INFO] [3/202] sub-12/sub-12_ses-PostCPB-1749360.nwb: 2 issues
+2026-12-25 14:17:41,498 [    INFO] [4/202] sub-12/sub-12_ses-PreCPB-914400.nwb: 2 issues
+2026-12-25 14:17:41,605 [    INFO] [5/202] sub-12/sub-12_ses-OnCPB-1297200.nwb: 2 issues
+2026-12-25 14:17:41,837 [    INFO] [6/202] sub-12/sub-12_ses-OnCPB-1590960.nwb: 2 issues
+2026-12-25 14:17:42,109 [    INFO] [7/202] sub-12/sub-12_ses-PreCPB-885600.nwb: 2 issues
+2026-12-25 14:17:42,134 [    INFO] [8/202] sub-12/sub-12_ses-PreCPB-1029360.nwb: 2 issues
+2026-12-25 14:17:44,180 [    INFO] [9/202] sub-12/sub-12_ses-PreCPB-1.nwb: 2 issues
+2026-12-25 14:17:44,774 [    INFO] [10/202] sub-4/sub-4_ses-OnCPB-1086720.nwb: 3 issues
+2026-12-25 14:17:44,802 [    INFO] [11/202] sub-4/sub-4_ses-OnCPB-1374720.nwb: 3 issues
+2026-12-25 14:17:44,838 [    INFO] [12/202] sub-4/sub-4_ses-OnCPB-1446720.nwb: 3 issues
+2026-12-25 14:17:44,924 [    INFO] [13/202] sub-4/sub-4_ses-PostCPB-2916240.nwb: 3 issues
+2026-12-25 14:17:44,990 [    INFO] [14/202] sub-4/sub-4_ses-PostCPB-3060240.nwb: 3 issues
+2026-12-25 14:17:45,263 [    INFO] [15/202] sub-4/sub-4_ses-OnCPB-1878720.nwb: 3 issues
+2026-12-25 14:17:45,453 [    INFO] [16/202] sub-4/sub-4_ses-PostCPB-3204240.nwb: 3 issues
+2026-12-25 14:17:47,466 [    INFO] [17/202] sub-4/sub-4_ses-OnCPB-2022720.nwb: 3 issues
+2026-12-25 14:17:47,879 [    INFO] [18/202] sub-4/sub-4_ses-PostCPB-2988240.nwb: 3 issues
+2026-12-25 14:17:47,997 [    INFO] [19/202] sub-4/sub-4_ses-OnCPB-1518720.nwb: 3 issues
+2026-12-25 14:17:48,378 [    INFO] [20/202] sub-4/sub-4_ses-OnCPB-2166720.nwb: 3 issues
+2026-12-25 14:17:48,433 [    INFO] [21/202] sub-4/sub-4_ses-OnCPB-1302720.nwb: 3 issues
+2026-12-25 14:17:48,451 [    INFO] [22/202] sub-4/sub-4_ses-OnCPB-1662720.nwb: 3 issues
+2026-12-25 14:17:48,504 [    INFO] [23/202] sub-4/sub-4_ses-PostCPB-2598720.nwb: 3 issues
+2026-12-25 14:17:48,553 [    INFO] [24/202] sub-4/sub-4_ses-PreCPB-659040.nwb: 3 issues
+2026-12-25 14:17:50,538 [    INFO] [25/202] sub-4/sub-4_ses-OnCPB-1806720.nwb: 3 issues
+2026-12-25 14:17:51,133 [    INFO] [26/202] sub-6/sub-6_ses-OnCPB-1447680.nwb: 3 issues
+2026-12-25 14:17:51,186 [    INFO] [27/202] sub-6/sub-6_ses-OnCPB-2186400.nwb: 3 issues
+2026-12-25 14:17:51,626 [    INFO] [28/202] sub-6/sub-6_ses-OnCPB-1195200.nwb: 3 issues
+2026-12-25 14:17:51,773 [    INFO] [29/202] sub-6/sub-6_ses-OnCPB-1964400.nwb: 3 issues
+2026-12-25 14:17:51,936 [    INFO] [30/202] sub-6/sub-6_ses-OnCPB-1663680.nwb: 3 issues
+2026-12-25 14:17:51,953 [    INFO] [31/202] sub-6/sub-6_ses-PostCPB-2526000.nwb: 3 issues
+2026-12-25 14:17:51,973 [    INFO] [32/202] sub-6/sub-6_ses-OnCPB-1591680.nwb: 3 issues
+2026-12-25 14:17:53,870 [    INFO] [33/202] sub-6/sub-6_ses-OnCPB-1519680.nwb: 3 issues
+2026-12-25 14:17:54,348 [    INFO] [34/202] sub-6/sub-6_ses-PreCPB-903360.nwb: 3 issues
+2026-12-25 14:17:54,415 [    INFO] [35/202] sub-6/sub-6_ses-OnCPB-2036400.nwb: 3 issues
+2026-12-25 14:17:54,832 [    INFO] [36/202] sub-6/sub-6_ses-OnCPB-1375680.nwb: 3 issues
+2026-12-25 14:17:54,930 [    INFO] [37/202] sub-6/sub-6_ses-OnCPB-1123200.nwb: 3 issues
+2026-12-25 14:17:55,185 [    INFO] [38/202] sub-6/sub-6_ses-OnCPB-1303680.nwb: 3 issues
+2026-12-25 14:17:55,238 [    INFO] [39/202] sub-16/sub-16_ses-OnCPB-ICM2209680.nwb: 2 issues
+2026-12-25 14:17:55,410 [    INFO] [40/202] sub-6/sub-6_ses-OnCPB-1796400.nwb: 3 issues
+2026-12-25 14:17:56,870 [    INFO] [41/202] sub-16/sub-16_ses-OnCPB-ICM1561680.nwb: 2 issues
+2026-12-25 14:17:57,348 [    INFO] [42/202] sub-16/sub-16_ses-OnCPB-ICM1345680.nwb: 2 issues
+2026-12-25 14:17:57,555 [    INFO] [43/202] sub-16/sub-16_ses-PostCPB-ICM3360000.nwb: 2 issues
+2026-12-25 14:17:57,741 [    INFO] [44/202] sub-16/sub-16_ses-OnCPB-ICM1489680.nwb: 2 issues
+2026-12-25 14:17:57,870 [    INFO] [45/202] sub-16/sub-16_ses-OnCPB-ICM2137680.nwb: 2 issues
+2026-12-25 14:17:58,372 [    INFO] [46/202] sub-16/sub-16_ses-OnCPB-ICM1777680.nwb: 2 issues
+2026-12-25 14:17:58,469 [    INFO] [47/202] sub-16/sub-16_ses-OnCPB-ICM1849680.nwb: 2 issues
+2026-12-25 14:17:58,564 [    INFO] [48/202] sub-16/sub-16_ses-OnCPB-ICM3288000.nwb: 2 issues
+2026-12-25 14:17:59,875 [    INFO] [49/202] sub-16/sub-16_ses-OnCPB-ICM1705680.nwb: 2 issues
+2026-12-25 14:18:00,252 [    INFO] [50/202] sub-16/sub-16_ses-OnCPB-ICM1273680.nwb: 2 issues
+2026-12-25 14:18:00,512 [    INFO] [51/202] sub-16/sub-16_ses-OnCPB-ICM1633680.nwb: 2 issues
+2026-12-25 14:18:00,661 [    INFO] [52/202] sub-16/sub-16_ses-OnCPB-ICM798000.nwb: 2 issues
+2026-12-25 14:18:00,940 [    INFO] [53/202] sub-16/sub-16_ses-OnCPB-ICM920880.nwb: 2 issues
+2026-12-25 14:18:01,140 [    INFO] [54/202] sub-16/sub-16_ses-PostCPB-ICM3504000.nwb: 2 issues
+2026-12-25 14:18:01,402 [    INFO] [55/202] sub-16/sub-16_ses-OnCPB-ICM3144000.nwb: 2 issues
+2026-12-25 14:18:01,718 [    INFO] [56/202] sub-16/sub-16_ses-PreCPB-ICM613200.nwb: 2 issues
+2026-12-25 14:18:02,739 [    INFO] [57/202] sub-16/sub-16_ses-OnCPB-ICM1993680.nwb: 2 issues
+2026-12-25 14:18:03,086 [    INFO] [58/202] sub-16/sub-16_ses-OnCPB-ICM3216000.nwb: 2 issues
+2026-12-25 14:18:03,324 [    INFO] [59/202] sub-16/sub-16_ses-OnCPB-ICM2065680.nwb: 2 issues
+2026-12-25 14:18:03,525 [    INFO] [60/202] sub-16/sub-16_ses-OnCPB-ICM3029280.nwb: 2 issues
+2026-12-25 14:18:03,920 [    INFO] [61/202] sub-16/sub-16_ses-OnCPB-ICM2388000.nwb: 2 issues
+2026-12-25 14:18:04,011 [    INFO] [62/202] sub-16/sub-16_ses-OnCPB-ICM1417680.nwb: 2 issues
+2026-12-25 14:18:04,331 [    INFO] [63/202] sub-16/sub-16_ses-OnCPB-ICM1921680.nwb: 2 issues
+2026-12-25 14:18:04,556 [    INFO] [64/202] sub-16/sub-16_ses-PostCPB-ICM3432000.nwb: 2 issues
+2026-12-25 14:18:05,784 [    INFO] [65/202] sub-16/sub-16_ses-OnCPB-ICM1064880.nwb: 2 issues
+2026-12-25 14:18:05,824 [    INFO] [66/202] sub-16/sub-16_ses-OnCPB-ICM992880.nwb: 2 issues
+2026-12-25 14:18:06,213 [    INFO] [67/202] sub-14/sub-14_ses-NoCPB-1296000.nwb: 2 issues
+2026-12-25 14:18:06,470 [    INFO] [68/202] sub-14/sub-14_ses-NoCPB-2169000.nwb: 2 issues
+2026-12-25 14:18:06,701 [    INFO] [69/202] sub-14/sub-14_ses-NoCPB-783000.nwb: 2 issues
+2026-12-25 14:18:06,773 [    INFO] [70/202] sub-14/sub-14_ses-NoCPB-1116000.nwb: 2 issues
+2026-12-25 14:18:07,153 [    INFO] [71/202] sub-14/sub-14_ses-NoCPB-1674000.nwb: 2 issues
+2026-12-25 14:18:07,389 [    INFO] [72/202] sub-14/sub-14_ses-NoCPB-1026000.nwb: 2 issues
+2026-12-25 14:18:08,684 [    INFO] [73/202] sub-14/sub-14_ses-NoCPB-2259000.nwb: 2 issues
+2026-12-25 14:18:08,792 [    INFO] [74/202] sub-14/sub-14_ses-NoCPB-1494000.nwb: 2 issues
+2026-12-25 14:18:09,039 [    INFO] [75/202] sub-14/sub-14_ses-NoCPB-2079000.nwb: 2 issues
+2026-12-25 14:18:09,224 [    INFO] [76/202] sub-14/sub-14_ses-NoCPB-1206000.nwb: 2 issues
+2026-12-25 14:18:09,742 [    INFO] [77/202] sub-14/sub-14_ses-NoCPB-1944000.nwb: 2 issues
+2026-12-25 14:18:09,751 [    INFO] [78/202] sub-14/sub-14_ses-NoCPB-936000.nwb: 2 issues
+2026-12-25 14:18:10,294 [    INFO] [79/202] sub-14/sub-14_ses-NoCPB-1854000.nwb: 2 issues
+2026-12-25 14:18:10,372 [    INFO] [80/202] sub-14/sub-14_ses-NoCPB-1584000.nwb: 2 issues
+2026-12-25 14:18:11,648 [    INFO] [81/202] sub-15/sub-15_ses-OnCPB-2735040.nwb: 2 issues
+2026-12-25 14:18:11,650 [    INFO] [82/202] sub-15/sub-15_ses-OnCPB-2384880.nwb: 2 issues
+2026-12-25 14:18:12,064 [    INFO] [83/202] sub-15/sub-15_ses-OnCPB-2113920.nwb: 2 issues
+2026-12-25 14:18:12,072 [    INFO] [84/202] sub-15/sub-15_ses-OnCPB-2612400.nwb: 2 issues
+2026-12-25 14:18:12,563 [    INFO] [85/202] sub-15/sub-15_ses-OnCPB-2185920.nwb: 2 issues
+2026-12-25 14:18:12,926 [    INFO] [86/202] sub-15/sub-15_ses-OnCPB-2312880.nwb: 2 issues
+2026-12-25 14:18:13,187 [    INFO] [87/202] sub-10/sub-10_ses-OnCPB-1939440.nwb: 2 issues
+2026-12-25 14:18:13,400 [    INFO] [88/202] sub-10/sub-10_ses-OnCPB-1867440.nwb: 2 issues
+2026-12-25 14:18:14,760 [    INFO] [89/202] sub-10/sub-10_ses-OnCPB-1565040.nwb: 2 issues
+2026-12-25 14:18:14,797 [    INFO] [90/202] sub-10/sub-10_ses-OnCPB-1709040.nwb: 2 issues
+2026-12-25 14:18:15,263 [    INFO] [91/202] sub-10/sub-10_ses-OnCPB-1421040.nwb: 2 issues
+2026-12-25 14:18:15,522 [    INFO] [92/202] sub-10/sub-10_ses-OnCPB-1493040.nwb: 2 issues
+2026-12-25 14:18:15,771 [    INFO] [93/202] sub-10/sub-10_ses-PreCPB-1044000.nwb: 2 issues
+2026-12-25 14:18:15,942 [    INFO] [94/202] sub-10/sub-10_ses-OnCPB-2371440.nwb: 2 issues
+2026-12-25 14:18:16,369 [    INFO] [95/202] sub-10/sub-10_ses-OnCPB-2011440.nwb: 2 issues
+2026-12-25 14:18:16,563 [    INFO] [96/202] sub-10/sub-10_ses-OnCPB-1637040.nwb: 2 issues
+2026-12-25 14:18:17,630 [    INFO] [97/202] sub-10/sub-10_ses-OnCPB-2515440.nwb: 2 issues
+2026-12-25 14:18:17,850 [    INFO] [98/202] sub-10/sub-10_ses-PreCPB-972000.nwb: 2 issues
+2026-12-25 14:18:18,146 [    INFO] [99/202] sub-10/sub-10_ses-OnCPB-2227440.nwb: 2 issues
+2026-12-25 14:18:18,281 [    INFO] [100/202] sub-10/sub-10_ses-OnCPB-1133040.nwb: 2 issues
+2026-12-25 14:18:18,853 [    INFO] [101/202] sub-11/sub-11_ses-PostCPB-1583520.nwb: 2 issues
+2026-12-25 14:18:18,856 [    INFO] [102/202] sub-11/sub-11_ses-PostCPB-1655520.nwb: 2 issues
+2026-12-25 14:18:19,280 [    INFO] [103/202] sub-11/sub-11_ses-OnCPB-1230720.nwb: 2 issues
+2026-12-25 14:18:19,688 [    INFO] [104/202] sub-11/sub-11_ses-OnCPB-1367520.nwb: 2 issues
+2026-12-25 14:18:20,632 [    INFO] [105/202] sub-11/sub-11_ses-PreCPB-1029120.nwb: 2 issues
+2026-12-25 14:18:21,102 [    INFO] [106/202] sub-3/sub-3_ses-PreCPB-491760.nwb: 3 issues
+2026-12-25 14:18:21,342 [    INFO] [107/202] sub-3/sub-3_ses-PreCPB-779760.nwb: 3 issues
+2026-12-25 14:18:21,402 [    INFO] [108/202] sub-3/sub-3_ses-PostCPB-3655440.nwb: 3 issues
+2026-12-25 14:18:22,087 [    INFO] [109/202] sub-3/sub-3_ses-PostCPB-3799440.nwb: 3 issues
+2026-12-25 14:18:22,145 [    INFO] [110/202] sub-3/sub-3_ses-PostCPB-4105920.nwb: 3 issues
+2026-12-25 14:18:22,862 [    INFO] [111/202] sub-3/sub-3_ses-PreCPB-707760.nwb: 3 issues
+2026-12-25 14:18:23,109 [    INFO] [112/202] sub-3/sub-3_ses-PostCPB-3727440.nwb: 3 issues
+2026-12-25 14:18:23,822 [    INFO] [113/202] sub-3/sub-3_ses-PostCPB-3412800.nwb: 3 issues
+2026-12-25 14:18:24,396 [    INFO] [114/202] sub-3/sub-3_ses-PreCPB-851760.nwb: 3 issues
+2026-12-25 14:18:24,622 [    INFO] [115/202] sub-3/sub-3_ses-OnCPB-3042960.nwb: 3 issues
+2026-12-25 14:18:24,635 [    INFO] [116/202] sub-3/sub-3_ses-OnCPB-3258960.nwb: 3 issues
+2026-12-25 14:18:25,201 [    INFO] [117/202] sub-3/sub-3_ses-PreCPB-635760.nwb: 3 issues
+2026-12-25 14:18:25,551 [    INFO] [118/202] sub-3/sub-3_ses-PreCPB-1124640.nwb: 3 issues
+2026-12-25 14:18:26,161 [    INFO] [119/202] sub-3/sub-3_ses-OnCPB-3186960.nwb: 3 issues
+2026-12-25 14:18:26,480 [    INFO] [120/202] sub-3/sub-3_ses-OnCPB-2898960.nwb: 3 issues
+2026-12-25 14:18:26,923 [    INFO] [121/202] sub-3/sub-3_ses-OnCPB-2970960.nwb: 3 issues
+2026-12-25 14:18:27,470 [    INFO] [122/202] sub-3/sub-3_ses-PostCPB-3871440.nwb: 3 issues
+2026-12-25 14:18:27,958 [    INFO] [123/202] sub-3/sub-3_ses-OnCPB-3340800.nwb: 3 issues
+2026-12-25 14:18:28,019 [    INFO] [124/202] sub-3/sub-3_ses-PreCPB-940080.nwb: 3 issues
+2026-12-25 14:18:28,405 [    INFO] [125/202] sub-3/sub-3_ses-PreCPB-419760.nwb: 3 issues
+2026-12-25 14:18:28,675 [    INFO] [126/202] sub-3/sub-3_ses-PostCPB-3943440.nwb: 3 issues
+2026-12-25 14:18:29,455 [    INFO] [127/202] sub-3/sub-3_ses-PostCPB-4177920.nwb: 3 issues
+2026-12-25 14:18:29,760 [    INFO] [128/202] sub-3/sub-3_ses-PreCPB-347760.nwb: 3 issues
+2026-12-25 14:18:30,109 [    INFO] [129/202] sub-3/sub-3_ses-PostCPB-3484800.nwb: 3 issues
+2026-12-25 14:18:30,752 [    INFO] [130/202] sub-3/sub-3_ses-PreCPB-563760.nwb: 3 issues
+2026-12-25 14:18:31,190 [    INFO] [131/202] sub-5/sub-5_ses-PreCPB-215040.nwb: 3 issues
+2026-12-25 14:18:31,283 [    INFO] [132/202] sub-5/sub-5_ses-PreCPB-287040.nwb: 3 issues
+2026-12-25 14:18:31,512 [    INFO] [133/202] sub-5/sub-5_ses-PreCPB-359040.nwb: 3 issues
+2026-12-25 14:18:31,723 [    INFO] [134/202] sub-8/sub-8_ses-OnCPB-47040.nwb: 2 issues
+2026-12-25 14:18:32,622 [    INFO] [135/202] sub-8/sub-8_ses-OnCPB-335040.nwb: 2 issues
+2026-12-25 14:18:32,788 [    INFO] [136/202] sub-8/sub-8_ses-OnCPB-119040.nwb: 2 issues
+2026-12-25 14:18:32,984 [    INFO] [137/202] sub-8/sub-8_ses-OnCPB-448080.nwb: 2 issues
+2026-12-25 14:18:33,671 [    INFO] [138/202] sub-8/sub-8_ses-OnCPB-263040.nwb: 2 issues
+2026-12-25 14:18:34,037 [    INFO] [139/202] sub-8/sub-8_ses-OnCPB-191040.nwb: 2 issues
+2026-12-25 14:18:34,180 [    INFO] [140/202] sub-8/sub-8_ses-OnCPB-520080.nwb: 2 issues
+2026-12-25 14:18:34,431 [    INFO] [141/202] sub-9/sub-9_ses-OnCPB-1492320.nwb: 2 issues
+2026-12-25 14:18:34,652 [    INFO] [142/202] sub-9/sub-9_ses-OnCPB-772320.nwb: 2 issues
+2026-12-25 14:18:35,658 [    INFO] [143/202] sub-9/sub-9_ses-OnCPB-1780320.nwb: 2 issues
+2026-12-25 14:18:35,708 [    INFO] [144/202] sub-9/sub-9_ses-PreCPB-408480.nwb: 2 issues
+2026-12-25 14:18:35,887 [    INFO] [145/202] sub-9/sub-9_ses-OnCPB-1348320.nwb: 2 issues
+2026-12-25 14:18:36,873 [    INFO] [146/202] sub-9/sub-9_ses-OnCPB-1276320.nwb: 2 issues
+2026-12-25 14:18:37,039 [    INFO] [147/202] sub-9/sub-9_ses-OnCPB-844320.nwb: 2 issues
+2026-12-25 14:18:37,221 [    INFO] [148/202] sub-9/sub-9_ses-OnCPB-1420320.nwb: 2 issues
+2026-12-25 14:18:37,478 [    INFO] [149/202] sub-9/sub-9_ses-OnCPB-1132320.nwb: 2 issues
+2026-12-25 14:18:37,578 [    INFO] [150/202] sub-9/sub-9_ses-OnCPB-1204320.nwb: 2 issues
+2026-12-25 14:18:38,388 [    INFO] [151/202] sub-9/sub-9_ses-OnCPB-1564320.nwb: 2 issues
+2026-12-25 14:18:38,923 [    INFO] [152/202] sub-9/sub-9_ses-PreCPB-189840.nwb: 2 issues
+2026-12-25 14:18:39,004 [    INFO] [153/202] sub-9/sub-9_ses-OnCPB-117840.nwb: 2 issues
+2026-12-25 14:18:39,767 [    INFO] [154/202] sub-9/sub-9_ses-OnCPB-1060320.nwb: 2 issues
+2026-12-25 14:18:39,814 [    INFO] [155/202] sub-9/sub-9_ses-PreCPB-336480.nwb: 2 issues
+2026-12-25 14:18:40,163 [    INFO] [156/202] sub-9/sub-9_ses-OnCPB-700320.nwb: 2 issues
+2026-12-25 14:18:40,599 [    INFO] [157/202] sub-1/sub-1_ses-PostCPB-3387120.nwb: 3 issues
+2026-12-25 14:18:40,669 [    INFO] [158/202] sub-1/sub-1_ses-PostCPB-3995520.nwb: 3 issues
+2026-12-25 14:18:41,419 [    INFO] [159/202] sub-1/sub-1_ses-OnCPB-951600.nwb: 3 issues
+2026-12-25 14:18:42,223 [    INFO] [160/202] sub-1/sub-1_ses-OnCPB-1167600.nwb: 3 issues
+2026-12-25 14:18:42,327 [    INFO] [161/202] sub-1/sub-1_ses-OnCPB-2534160.nwb: 3 issues
+2026-12-25 14:18:43,044 [    INFO] [162/202] sub-1/sub-1_ses-PostCPB-3923520.nwb: 3 issues
+2026-12-25 14:18:43,161 [    INFO] [163/202] sub-1/sub-1_ses-OnCPB-2966160.nwb: 3 issues
+2026-12-25 14:18:43,358 [    INFO] [164/202] sub-1/sub-1_ses-PreCPB-693120.nwb: 3 issues
+2026-12-25 14:18:43,795 [    INFO] [165/202] sub-1/sub-1_ses-OnCPB-3110160.nwb: 3 issues
+2026-12-25 14:18:44,021 [    INFO] [166/202] sub-1/sub-1_ses-PostCPB-3675120.nwb: 3 issues
+2026-12-25 14:18:44,701 [    INFO] [167/202] sub-1/sub-1_ses-OnCPB-2894160.nwb: 3 issues
+2026-12-25 14:18:45,468 [    INFO] [168/202] sub-1/sub-1_ses-OnCPB-2418960.nwb: 3 issues
+2026-12-25 14:18:45,537 [    INFO] [169/202] sub-1/sub-1_ses-PostCPB-3206160.nwb: 3 issues
+2026-12-25 14:18:46,154 [    INFO] [170/202] sub-1/sub-1_ses-OnCPB-2346960.nwb: 3 issues
+2026-12-25 14:18:46,207 [    INFO] [171/202] sub-1/sub-1_ses-OnCPB-2606160.nwb: 3 issues
+2026-12-25 14:18:46,411 [    INFO] [172/202] sub-1/sub-1_ses-OnCPB-1023600.nwb: 3 issues
+2026-12-25 14:18:47,046 [    INFO] [173/202] sub-1/sub-1_ses-OnCPB-3038160.nwb: 3 issues
+2026-12-25 14:18:47,110 [    INFO] [174/202] sub-1/sub-1_ses-PreCPB-765120.nwb: 3 issues
+2026-12-25 14:18:47,921 [    INFO] [175/202] sub-1/sub-1_ses-OnCPB-2822160.nwb: 3 issues
+2026-12-25 14:18:48,702 [    INFO] [176/202] sub-1/sub-1_ses-PostCPB-3603120.nwb: 3 issues
+2026-12-25 14:18:48,714 [    INFO] [177/202] sub-1/sub-1_ses-PostCPB-3278160.nwb: 3 issues
+2026-12-25 14:18:49,354 [    INFO] [178/202] sub-1/sub-1_ses-OnCPB-2678160.nwb: 3 issues
+2026-12-25 14:18:49,441 [    INFO] [179/202] sub-1/sub-1_ses-PostCPB-3779520.nwb: 3 issues
+2026-12-25 14:18:49,496 [    INFO] [180/202] sub-1/sub-1_ses-PostCPB-3531120.nwb: 3 issues
+2026-12-25 14:18:50,238 [    INFO] [181/202] sub-1/sub-1_ses-OnCPB-2226480.nwb: 3 issues
+2026-12-25 14:18:50,371 [    INFO] [182/202] sub-1/sub-1_ses-OnCPB-1239600.nwb: 3 issues
+2026-12-25 14:18:50,985 [    INFO] [183/202] sub-1/sub-1_ses-OnCPB-1095600.nwb: 3 issues
+2026-12-25 14:18:51,818 [    INFO] [184/202] sub-7/sub-7_ses-PostCPB-1724400.nwb: 2 issues
+2026-12-25 14:18:51,936 [    INFO] [185/202] sub-1/sub-1_ses-OnCPB-2750160.nwb: 3 issues
+2026-12-25 14:18:52,214 [    INFO] [186/202] sub-7/sub-7_ses-PostCPB-1868400.nwb: 2 issues
+2026-12-25 14:18:52,527 [    INFO] [187/202] sub-7/sub-7_ses-OnCPB-1213200.nwb: 2 issues
+2026-12-25 14:18:52,562 [    INFO] [188/202] sub-7/sub-7_ses-PostCPB-1652400.nwb: 2 issues
+2026-12-25 14:18:53,308 [    INFO] [189/202] sub-7/sub-7_ses-OnCPB-1141200.nwb: 2 issues
+2026-12-25 14:18:53,349 [    INFO] [190/202] sub-7/sub-7_ses-OnCPB-1443600.nwb: 2 issues
+2026-12-25 14:18:53,939 [    INFO] [191/202] sub-13/sub-13_ses-NoCPB-590400.nwb: 2 issues
+2026-12-25 14:18:54,829 [    INFO] [192/202] sub-13/sub-13_ses-NoCPB-201600.nwb: 2 issues
+2026-12-25 14:18:55,166 [    INFO] [193/202] sub-13/sub-13_ses-NoCPB-676800.nwb: 2 issues
+2026-12-25 14:18:55,177 [    INFO] [194/202] sub-13/sub-13_ses-NoCPB-338400.nwb: 2 issues
+2026-12-25 14:18:55,436 [    INFO] [195/202] sub-13/sub-13_ses-NoCPB-57600.nwb: 2 issues
+2026-12-25 14:18:55,548 [    INFO] [196/202] sub-13/sub-13_ses-NoCPB-129600.nwb: 2 issues
+2026-12-25 14:18:56,466 [    INFO] [197/202] sub-2/sub-2_ses-OnCPB-4218720.nwb: 3 issues
+2026-12-25 14:18:56,591 [    INFO] [198/202] sub-2/sub-2_ses-OnCPB-1147200.nwb: 3 issues
+2026-12-25 14:18:57,089 [    INFO] [199/202] sub-2/sub-2_ses-OnCPB-4104000.nwb: 3 issues
+2026-12-25 14:18:57,616 [    INFO] [200/202] sub-2/sub-2_ses-OnCPB-1075200.nwb: 3 issues
+2026-12-25 14:18:58,183 [    INFO] [201/202] sub-2/sub-2_ses-OnCPB-3721440.nwb: 3 issues
+2026-12-25 14:18:58,353 [    INFO] [202/202] sub-2/sub-2_ses-OnCPB-3822240.nwb: 3 issues
+2026-12-25 14:18:59,832 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 698
+By severity:
+  WARNING: 496
+  INFO: 202
+By validator:
+  nwbinspector: 496
+  dandi: 202
+By standard:
+  N/A: 496
+  DANDI-LAYOUT: 202
+2026-12-25 14:18:59,834 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.17.28Z-4050.log
+2026-12-25 14:19:00,510 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.19.00Z-48612.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
